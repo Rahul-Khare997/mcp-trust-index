@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23 16:55 UTC",
+  "generated_at": "2026-11-30 17:52 UTC",
   "methodology_version": "1.0.0",
   "stats": {
     "total": 30,
@@ -11,7 +11,7 @@
       "F": 1
     },
     "graveyards": 3,
-    "avg_score": 87.0
+    "avg_score": 87.2
   },
   "servers": [
     {
@@ -24,8 +24,8 @@
       "security_score": 50,
       "liveness_score": 50,
       "graveyard": false,
-      "stars": 9944,
-      "days_since_push": 0.1
+      "stars": 9976,
+      "days_since_push": 3.0
     },
     {
       "rank": 2,
@@ -37,8 +37,8 @@
       "security_score": 50,
       "liveness_score": 50,
       "graveyard": false,
-      "stars": 34692,
-      "days_since_push": 2.3
+      "stars": 34866,
+      "days_since_push": 0.1
     },
     {
       "rank": 3,
@@ -50,8 +50,8 @@
       "security_score": 50,
       "liveness_score": 50,
       "graveyard": false,
-      "stars": 40059,
-      "days_since_push": 4.9
+      "stars": 40347,
+      "days_since_push": 0.3
     },
     {
       "rank": 4,
@@ -63,8 +63,8 @@
       "security_score": 50,
       "liveness_score": 50,
       "graveyard": false,
-      "stars": 11349,
-      "days_since_push": 4.8
+      "stars": 11392,
+      "days_since_push": 0.0
     },
     {
       "rank": 5,
@@ -76,8 +76,8 @@
       "security_score": 50,
       "liveness_score": 50,
       "graveyard": false,
-      "stars": 6147,
-      "days_since_push": 0.6
+      "stars": 6173,
+      "days_since_push": 7.7
     },
     {
       "rank": 6,
@@ -89,11 +89,24 @@
       "security_score": 50,
       "liveness_score": 50,
       "graveyard": false,
-      "stars": 65334,
-      "days_since_push": 0.1
+      "stars": 65692,
+      "days_since_push": 0.2
     },
     {
       "rank": 7,
+      "slug": "qdrant/mcp-server-qdrant",
+      "url": "https://github.com/qdrant/mcp-server-qdrant",
+      "category": "Databases & data",
+      "grade": "A",
+      "trust_score": 97,
+      "security_score": 50,
+      "liveness_score": 47,
+      "graveyard": false,
+      "stars": 1581,
+      "days_since_push": 0.3
+    },
+    {
+      "rank": 8,
       "slug": "modelcontextprotocol/servers",
       "url": "https://github.com/modelcontextprotocol/servers",
       "category": "Reference & SDKs",
@@ -102,11 +115,11 @@
       "security_score": 45,
       "liveness_score": 50,
       "graveyard": false,
-      "stars": 92190,
-      "days_since_push": 4.0
+      "stars": 92378,
+      "days_since_push": 0.3
     },
     {
-      "rank": 8,
+      "rank": 9,
       "slug": "modelcontextprotocol/typescript-sdk",
       "url": "https://github.com/modelcontextprotocol/typescript-sdk",
       "category": "Reference & SDKs",
@@ -115,11 +128,11 @@
       "security_score": 44,
       "liveness_score": 50,
       "graveyard": false,
-      "stars": 13812,
-      "days_since_push": 3.9
+      "stars": 13849,
+      "days_since_push": 0.2
     },
     {
-      "rank": 9,
+      "rank": 10,
       "slug": "apify/actors-mcp-server",
       "url": "https://github.com/apify/apify-mcp-server",
       "category": "Web, search & browsing",
@@ -128,11 +141,11 @@
       "security_score": 50,
       "liveness_score": 42,
       "graveyard": false,
-      "stars": 17566,
+      "stars": 18567,
       "days_since_push": 0.1
     },
     {
-      "rank": 10,
+      "rank": 11,
       "slug": "googleapis/genai-toolbox",
       "url": "https://github.com/googleapis/mcp-toolbox",
       "category": "Cloud & infrastructure",
@@ -141,11 +154,11 @@
       "security_score": 50,
       "liveness_score": 42,
       "graveyard": false,
-      "stars": 16941,
-      "days_since_push": 2.8
+      "stars": 17020,
+      "days_since_push": 3.0
     },
     {
-      "rank": 11,
+      "rank": 12,
       "slug": "grafana/mcp-grafana",
       "url": "https://github.com/grafana/mcp-grafana",
       "category": "Developer tools & platforms",
@@ -154,11 +167,11 @@
       "security_score": 42,
       "liveness_score": 50,
       "graveyard": false,
-      "stars": 3695,
-      "days_since_push": 0.0
+      "stars": 3716,
+      "days_since_push": 0.1
     },
     {
-      "rank": 12,
+      "rank": 13,
       "slug": "jlowin/fastmcp",
       "url": "https://github.com/PrefectHQ/fastmcp",
       "category": "Reference & SDKs",
@@ -167,11 +180,11 @@
       "security_score": 50,
       "liveness_score": 42,
       "graveyard": false,
-      "stars": 28719,
+      "stars": 28818,
       "days_since_push": 0.0
     },
     {
-      "rank": 13,
+      "rank": 14,
       "slug": "mongodb-js/mongodb-mcp-server",
       "url": "https://github.com/mongodb-js/mongodb-mcp-server",
       "category": "Databases & data",
@@ -180,11 +193,11 @@
       "security_score": 42,
       "liveness_score": 50,
       "graveyard": false,
-      "stars": 1164,
-      "days_since_push": 0.1
+      "stars": 1167,
+      "days_since_push": 0.0
     },
     {
-      "rank": 14,
+      "rank": 15,
       "slug": "stripe/agent-toolkit",
       "url": "https://github.com/stripe/ai",
       "category": "Developer tools & platforms",
@@ -193,11 +206,11 @@
       "security_score": 50,
       "liveness_score": 42,
       "graveyard": false,
-      "stars": 2084,
-      "days_since_push": 0.7
+      "stars": 2101,
+      "days_since_push": 5.6
     },
     {
-      "rank": 15,
+      "rank": 16,
       "slug": "elastic/mcp-server-elasticsearch",
       "url": "https://github.com/elastic/mcp-server-elasticsearch",
       "category": "Databases & data",
@@ -206,11 +219,11 @@
       "security_score": 42,
       "liveness_score": 48,
       "graveyard": false,
-      "stars": 736,
-      "days_since_push": 0.4
+      "stars": 739,
+      "days_since_push": 5.6
     },
     {
-      "rank": 16,
+      "rank": 17,
       "slug": "redis/mcp-redis",
       "url": "https://github.com/redis/mcp-redis",
       "category": "Databases & data",
@@ -219,11 +232,11 @@
       "security_score": 42,
       "liveness_score": 48,
       "graveyard": false,
-      "stars": 644,
-      "days_since_push": 0.0
+      "stars": 645,
+      "days_since_push": 0.8
     },
     {
-      "rank": 17,
+      "rank": 18,
       "slug": "modelcontextprotocol/python-sdk",
       "url": "https://github.com/modelcontextprotocol/python-sdk",
       "category": "Reference & SDKs",
@@ -232,11 +245,11 @@
       "security_score": 39,
       "liveness_score": 50,
       "graveyard": false,
-      "stars": 24947,
-      "days_since_push": 6.3
+      "stars": 25015,
+      "days_since_push": 13.3
     },
     {
-      "rank": 18,
+      "rank": 19,
       "slug": "punkpeye/fastmcp",
       "url": "https://github.com/punkpeye/fastmcp",
       "category": "Reference & SDKs",
@@ -245,21 +258,8 @@
       "security_score": 36,
       "liveness_score": 50,
       "graveyard": false,
-      "stars": 3291,
-      "days_since_push": 4.7
-    },
-    {
-      "rank": 19,
-      "slug": "qdrant/mcp-server-qdrant",
-      "url": "https://github.com/qdrant/mcp-server-qdrant",
-      "category": "Databases & data",
-      "grade": "A",
-      "trust_score": 86,
-      "security_score": 42,
-      "liveness_score": 44,
-      "graveyard": false,
-      "stars": 1575,
-      "days_since_push": 3.0
+      "stars": 3288,
+      "days_since_push": 2.5
     },
     {
       "rank": 20,
@@ -271,8 +271,8 @@
       "security_score": 44,
       "liveness_score": 42,
       "graveyard": false,
-      "stars": 3024,
-      "days_since_push": 0.1
+      "stars": 3030,
+      "days_since_push": 0.0
     },
     {
       "rank": 21,
@@ -284,8 +284,8 @@
       "security_score": 42,
       "liveness_score": 42,
       "graveyard": false,
-      "stars": 5265,
-      "days_since_push": 2.7
+      "stars": 5284,
+      "days_since_push": 9.7
     },
     {
       "rank": 22,
@@ -297,24 +297,11 @@
       "security_score": 44,
       "liveness_score": 40,
       "graveyard": false,
-      "stars": 973,
+      "stars": 977,
       "days_since_push": 0.0
     },
     {
       "rank": 23,
-      "slug": "makenotion/notion-mcp-server",
-      "url": "https://github.com/makenotion/notion-mcp-server",
-      "category": "Productivity & knowledge",
-      "grade": "B",
-      "trust_score": 84,
-      "security_score": 42,
-      "liveness_score": 42,
-      "graveyard": false,
-      "stars": 4720,
-      "days_since_push": 25.0
-    },
-    {
-      "rank": 24,
       "slug": "mendableai/firecrawl-mcp-server",
       "url": "https://github.com/firecrawl/firecrawl-mcp-server",
       "category": "Web, search & browsing",
@@ -323,11 +310,11 @@
       "security_score": 42,
       "liveness_score": 42,
       "graveyard": false,
-      "stars": 7890,
-      "days_since_push": 0.1
+      "stars": 7957,
+      "days_since_push": 0.0
     },
     {
-      "rank": 25,
+      "rank": 24,
       "slug": "neondatabase/mcp-server-neon",
       "url": "https://github.com/neondatabase/mcp-server-neon",
       "category": "Databases & data",
@@ -337,10 +324,10 @@
       "liveness_score": 45,
       "graveyard": false,
       "stars": 667,
-      "days_since_push": 0.8
+      "days_since_push": 0.0
     },
     {
-      "rank": 26,
+      "rank": 25,
       "slug": "cloudflare/mcp-server-cloudflare",
       "url": "https://github.com/cloudflare/mcp-server-cloudflare",
       "category": "Developer tools & platforms",
@@ -349,7 +336,20 @@
       "security_score": 36,
       "liveness_score": 44,
       "graveyard": false,
-      "stars": 4489,
+      "stars": 4505,
+      "days_since_push": 39.1
+    },
+    {
+      "rank": 26,
+      "slug": "makenotion/notion-mcp-server",
+      "url": "https://github.com/makenotion/notion-mcp-server",
+      "category": "Productivity & knowledge",
+      "grade": "B",
+      "trust_score": 78,
+      "security_score": 42,
+      "liveness_score": 36,
+      "graveyard": false,
+      "stars": 4732,
       "days_since_push": 32.1
     },
     {
@@ -362,8 +362,8 @@
       "security_score": 37,
       "liveness_score": 25,
       "graveyard": false,
-      "stars": 5682,
-      "days_since_push": 345.5
+      "stars": 5681,
+      "days_since_push": 352.6
     },
     {
       "rank": 28,
@@ -375,8 +375,8 @@
       "security_score": 42,
       "liveness_score": 32,
       "graveyard": true,
-      "stars": 3397,
-      "days_since_push": 125.8
+      "stars": 3396,
+      "days_since_push": 132.8
     },
     {
       "rank": 29,
@@ -388,8 +388,8 @@
       "security_score": 50,
       "liveness_score": 20,
       "graveyard": true,
-      "stars": 605,
-      "days_since_push": 431.9
+      "stars": 604,
+      "days_since_push": 438.9
     },
     {
       "rank": 30,
@@ -401,8 +401,8 @@
       "security_score": 16,
       "liveness_score": 23,
       "graveyard": true,
-      "stars": 662,
-      "days_since_push": 243.7
+      "stars": 661,
+      "days_since_push": 250.8
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 > Playwright MCP server
 
-[🔗 Repository](https://github.com/microsoft/playwright-mcp) · ⭐ 40,059 · TypeScript · last push 5 days ago
+[🔗 Repository](https://github.com/microsoft/playwright-mcp) · ⭐ 40,347 · TypeScript · last push 0 days ago
 
 ## Score breakdown
 
@@ -36,7 +36,7 @@
 - ✅ Cuts tagged releases _(+8)_
 - ✅ Issue close rate 100% _(+8)_
 - ✅ Publishes an installable package _(+6)_
-- ✅ 40,059 stars _(+6)_
+- ✅ 40,347 stars _(+6)_
 
 **Missing:**
 - _Nothing missing._
@@ -47,4 +47,4 @@
 
 This is an **automated heuristic over public GitHub signals**, not a security audit. A missing signal is **not** a vulnerability — it may just mean the project doesn't advertise it. If you maintain this repo and want to improve or dispute the grade, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
-<sub>Generated 2026-11-23 16:55 UTC · methodology v1.0.0 · [← back to the index](../README.md)</sub>
+<sub>Generated 2026-11-30 17:52 UTC · methodology v1.0.0 · [← back to the index](../README.md)</sub>
