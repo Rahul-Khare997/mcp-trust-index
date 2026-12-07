@@ -4,15 +4,15 @@
 
 > Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and More 🔌
 
-[🔗 Repository](https://github.com/executeautomation/mcp-playwright) · ⭐ 5,681 · TypeScript · last push 353 days ago
+[🔗 Repository](https://github.com/executeautomation/mcp-playwright) · ⭐ 5,686 · TypeScript · last push 360 days ago
 
 ## Score breakdown
 
 | | Score |
 |:--|:--:|
 | 🛡️ Security | **37 / 50** |
-| ⚡ Liveness | **25 / 50** |
-| **🏅 Trust** | **62 / 100** → grade **C** |
+| ⚡ Liveness | **22 / 50** |
+| **🏅 Trust** | **59 / 100** → grade **C** |
 
 ### 🛡️ Security signals
 
@@ -32,9 +32,9 @@
 
 **Present:**
 - ✅ Recently maintained _(+5)_
-- ✅ Issue close rate 71% _(+8)_
+- ✅ Issue close rate 70% _(+5)_
 - ✅ Publishes an installable package _(+6)_
-- ✅ 5,681 stars _(+6)_
+- ✅ 5,686 stars _(+6)_
 
 **Missing:**
 - ⬜ Cuts tagged releases _(+8 available)_
@@ -45,4 +45,4 @@
 
 This is an **automated heuristic over public GitHub signals**, not a security audit. A missing signal is **not** a vulnerability — it may just mean the project doesn't advertise it. If you maintain this repo and want to improve or dispute the grade, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
-<sub>Generated 2026-11-30 17:52 UTC · methodology v1.0.0 · [← back to the index](../README.md)</sub>
+<sub>Generated 2026-12-07 17:57 UTC · methodology v1.0.0 · [← back to the index](../README.md)</sub>
