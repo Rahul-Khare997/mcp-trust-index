@@ -4,7 +4,7 @@
 
 > MCP server for Atlassian tools (Confluence, Jira)
 
-[🔗 Repository](https://github.com/sooperset/mcp-atlassian) · ⭐ 6,192 · Python · last push 15 days ago
+[🔗 Repository](https://github.com/sooperset/mcp-atlassian) · ⭐ 6,206 · Python · last push 2 days ago
 
 ## Score breakdown
 
@@ -34,9 +34,9 @@
 **Present:**
 - ✅ Recently maintained _(+22)_
 - ✅ Cuts tagged releases _(+8)_
-- ✅ Issue close rate 78% _(+8)_
+- ✅ Issue close rate 80% _(+8)_
 - ✅ Publishes an installable package _(+6)_
-- ✅ 6,192 stars _(+6)_
+- ✅ 6,206 stars _(+6)_
 
 **Missing:**
 - _Nothing missing._
@@ -47,4 +47,4 @@
 
 This is an **automated heuristic over public GitHub signals**, not a security audit. A missing signal is **not** a vulnerability — it may just mean the project doesn't advertise it. If you maintain this repo and want to improve or dispute the grade, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
-<sub>Generated 2026-12-07 17:57 UTC · methodology v1.0.0 · [← back to the index](../README.md)</sub>
+<sub>Generated 2026-12-14 23:59 UTC · methodology v1.0.0 · [← back to the index](../README.md)</sub>

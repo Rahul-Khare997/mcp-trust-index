@@ -4,7 +4,7 @@
 
 > An official Qdrant Model Context Protocol (MCP) server implementation
 
-[🔗 Repository](https://github.com/qdrant/mcp-server-qdrant) · ⭐ 1,584 · Python · last push 4 days ago
+[🔗 Repository](https://github.com/qdrant/mcp-server-qdrant) · ⭐ 1,588 · Python · last push 11 days ago
 
 ## Score breakdown
 
@@ -34,9 +34,9 @@
 **Present:**
 - ✅ Recently maintained _(+22)_
 - ✅ Cuts tagged releases _(+8)_
-- ✅ Issue close rate 53% _(+5)_
+- ✅ Issue close rate 54% _(+5)_
 - ✅ Publishes an installable package _(+6)_
-- ✅ 1,584 stars _(+6)_
+- ✅ 1,588 stars _(+6)_
 
 **Missing:**
 - _Nothing missing._
@@ -47,4 +47,4 @@
 
 This is an **automated heuristic over public GitHub signals**, not a security audit. A missing signal is **not** a vulnerability — it may just mean the project doesn't advertise it. If you maintain this repo and want to improve or dispute the grade, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
-<sub>Generated 2026-12-07 17:57 UTC · methodology v1.0.0 · [← back to the index](../README.md)</sub>
+<sub>Generated 2026-12-14 23:59 UTC · methodology v1.0.0 · [← back to the index](../README.md)</sub>

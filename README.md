@@ -13,9 +13,9 @@ Everyone else ranks MCP servers by *popularity*. We grade them on **security sig
 
 ![servers](https://img.shields.io/badge/servers-30-blue)
 ![avg trust](https://img.shields.io/badge/avg%20trust-86.5%2F100-brightgreen)
-![graveyards](https://img.shields.io/badge/graveyards-3-lightgrey)
+![graveyards](https://img.shields.io/badge/graveyards-4-lightgrey)
 ![methodology](https://img.shields.io/badge/methodology-v1.0.0-informational)
-![updated](https://img.shields.io/badge/updated-2026-12-07-green)
+![updated](https://img.shields.io/badge/updated-2026-12-14-green)
 
 ---
 
@@ -25,10 +25,10 @@ Everyone else ranks MCP servers by *popularity*. We grade them on **security sig
 |:-----:|:--------|:-----:|
 | 🟢 **A** | Strong security + actively maintained | 20 |
 | 🟩 **B** | Good hygiene, minor gaps | 6 |
-| 🟡 **C** | Mixed signals — check the report | 1 |
-| 🟠 **D** | Weak signals or aging | 2 |
+| 🟡 **C** | Mixed signals — check the report | 0 |
+| 🟠 **D** | Weak signals or aging | 3 |
 | 🔴 **F** | Missing most safety signals | 1 |
-| 🪦 | **Graveyard** — archived or no commits in >1 year | 3 |
+| 🪦 | **Graveyard** — archived or no commits in >1 year | 4 |
 
 > ⚖️ **Read this first.** Grades are an **automated heuristic over public signals** (license, tests, lockfiles, CI, container, auth docs, commit recency, releases, issue health, adoption). They are **informational, not a security audit**, and *absence of a signal is not an accusation of vulnerability*. A server can be perfectly safe and still score low simply because it doesn't advertise these signals. Maintainers: see [how to improve or dispute a grade](CONTRIBUTING.md). Full rules: [docs/METHODOLOGY.md](docs/METHODOLOGY.md).
 
@@ -47,7 +47,8 @@ Everyone else ranks MCP servers by *popularity*. We grade them on **security sig
 Archived or dormant (>1 year) — here be dragons.
 
 - **[browserbase/mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase)** — archived, last push 4 months ago
-- **[chroma-core/chroma-mcp](https://github.com/chroma-core/chroma-mcp)** — stale >1y, last push 14 months ago
+- **[chroma-core/chroma-mcp](https://github.com/chroma-core/chroma-mcp)** — stale >1y, last push 15 months ago
+- **[executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright)** — stale >1y, last push 12 months ago
 - **[mem0ai/mem0-mcp](https://github.com/mem0ai/mem0-mcp)** — archived, last push 8 months ago
 
 ---
@@ -60,61 +61,61 @@ _Legend: **Sec** = security /50 · **Live** = liveness /50 · **Trust** = total 
 
 | # | Grade | Server | Trust | Sec | Live | ⭐ | Last push | Δ | Report |
 |--:|:-----:|:-------|:-----:|:---:|:----:|--:|:---------:|:--|:------:|
-| 1 | 🟢 A | [awslabs/mcp](https://github.com/awslabs/mcp) | **100** | 50 | 50 | 10,003 | 0mo | — | [🔍](reports/awslabs__mcp.md) |
-| 10 | 🟢 A | [googleapis/genai-toolbox](https://github.com/googleapis/mcp-toolbox) | **92** | 50 | 42 | 17,156 | 0mo | ▲1 | [🔍](reports/googleapis__genai-toolbox.md) |
+| 1 | 🟢 A | [awslabs/mcp](https://github.com/awslabs/mcp) | **100** | 50 | 50 | 10,026 | 0mo | — | [🔍](reports/awslabs__mcp.md) |
+| 10 | 🟢 A | [googleapis/genai-toolbox](https://github.com/googleapis/mcp-toolbox) | **92** | 50 | 42 | 17,246 | 0mo | — | [🔍](reports/googleapis__genai-toolbox.md) |
 
 ### Developer tools & platforms
 
 | # | Grade | Server | Trust | Sec | Live | ⭐ | Last push | Δ | Report |
 |--:|:-----:|:-------|:-----:|:---:|:----:|--:|:---------:|:--|:------:|
-| 2 | 🟢 A | [github/github-mcp-server](https://github.com/github/github-mcp-server) | **100** | 50 | 50 | 35,049 | 0mo | — | [🔍](reports/github__github-mcp-server.md) |
-| 3 | 🟢 A | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | **100** | 50 | 50 | 40,676 | 0mo | — | [🔍](reports/microsoft__playwright-mcp.md) |
-| 11 | 🟢 A | [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) | **92** | 42 | 50 | 3,740 | 0mo | ▲1 | [🔍](reports/grafana__mcp-grafana.md) |
-| 16 | 🟢 A | [getsentry/sentry-mcp](https://github.com/getsentry/toolkit) | **90** | 50 | 40 | 989 | 0mo | ▲6 | [🔍](reports/getsentry__sentry-mcp.md) |
-| 24 | 🟩 B | [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | **80** | 36 | 44 | 4,521 | 1mo | ▲1 | [🔍](reports/cloudflare__mcp-server-cloudflare.md) |
-| 26 | 🟩 B | [stripe/agent-toolkit](https://github.com/stripe/ai) | **72** | 36 | 36 | 2,116 | 0mo | ▼11 | [🔍](reports/stripe__agent-toolkit.md) |
-| 27 | 🟡 C | [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright) | **59** | 37 | 22 | 5,686 | 11mo | — | [🔍](reports/executeautomation__mcp-playwright.md) |
+| 2 | 🟢 A | [github/github-mcp-server](https://github.com/github/github-mcp-server) | **100** | 50 | 50 | 35,275 | 0mo | — | [🔍](reports/github__github-mcp-server.md) |
+| 3 | 🟢 A | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | **100** | 50 | 50 | 41,031 | 0mo | — | [🔍](reports/microsoft__playwright-mcp.md) |
+| 11 | 🟢 A | [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) | **92** | 42 | 50 | 3,778 | 0mo | — | [🔍](reports/grafana__mcp-grafana.md) |
+| 16 | 🟢 A | [getsentry/sentry-mcp](https://github.com/getsentry/toolkit) | **90** | 50 | 40 | 993 | 0mo | — | [🔍](reports/getsentry__sentry-mcp.md) |
+| 25 | 🟩 B | [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | **80** | 36 | 44 | 4,534 | 1mo | ▼1 | [🔍](reports/cloudflare__mcp-server-cloudflare.md) |
+| 26 | 🟩 B | [stripe/agent-toolkit](https://github.com/stripe/ai) | **72** | 36 | 36 | 2,134 | 0mo | — | [🔍](reports/stripe__agent-toolkit.md) |
+| 29 | 🟠 D 🪦 | [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright) | **54** | 37 | 17 | 5,685 | 12mo | ▼2 | [🔍](reports/executeautomation__mcp-playwright.md) |
 
 ### Reference & SDKs
 
 | # | Grade | Server | Trust | Sec | Live | ⭐ | Last push | Δ | Report |
 |--:|:-----:|:-------|:-----:|:---:|:----:|--:|:---------:|:--|:------:|
-| 4 | 🟢 A | [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) | **100** | 50 | 50 | 11,442 | 0mo | — | [🔍](reports/modelcontextprotocol__inspector.md) |
-| 8 | 🟢 A | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | **95** | 45 | 50 | 92,626 | 0mo | — | [🔍](reports/modelcontextprotocol__servers.md) |
-| 12 | 🟢 A | [jlowin/fastmcp](https://github.com/PrefectHQ/fastmcp) | **92** | 50 | 42 | 28,892 | 0mo | ▲1 | [🔍](reports/jlowin__fastmcp.md) |
-| 14 | 🟢 A | [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | **91** | 44 | 47 | 13,885 | 0mo | ▼5 | [🔍](reports/modelcontextprotocol__typescript-sdk.md) |
-| 18 | 🟢 A | [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | **89** | 39 | 50 | 25,088 | 0mo | — | [🔍](reports/modelcontextprotocol__python-sdk.md) |
-| 19 | 🟢 A | [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | **86** | 36 | 50 | 3,289 | 0mo | — | [🔍](reports/punkpeye__fastmcp.md) |
+| 4 | 🟢 A | [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) | **100** | 50 | 50 | 11,481 | 0mo | — | [🔍](reports/modelcontextprotocol__inspector.md) |
+| 8 | 🟢 A | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | **95** | 45 | 50 | 92,870 | 0mo | — | [🔍](reports/modelcontextprotocol__servers.md) |
+| 12 | 🟢 A | [jlowin/fastmcp](https://github.com/PrefectHQ/fastmcp) | **92** | 50 | 42 | 28,985 | 0mo | — | [🔍](reports/jlowin__fastmcp.md) |
+| 14 | 🟢 A | [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | **91** | 44 | 47 | 13,918 | 0mo | — | [🔍](reports/modelcontextprotocol__typescript-sdk.md) |
+| 18 | 🟢 A | [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | **89** | 39 | 50 | 25,154 | 0mo | — | [🔍](reports/modelcontextprotocol__python-sdk.md) |
+| 19 | 🟢 A | [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | **86** | 36 | 50 | 3,293 | 0mo | — | [🔍](reports/punkpeye__fastmcp.md) |
 
 ### Productivity & knowledge
 
 | # | Grade | Server | Trust | Sec | Live | ⭐ | Last push | Δ | Report |
 |--:|:-----:|:-------|:-----:|:---:|:----:|--:|:---------:|:--|:------:|
-| 5 | 🟢 A | [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | **100** | 50 | 50 | 6,192 | 0mo | — | [🔍](reports/sooperset__mcp-atlassian.md) |
-| 25 | 🟩 B | [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) | **78** | 42 | 36 | 4,742 | 1mo | ▲1 | [🔍](reports/makenotion__notion-mcp-server.md) |
-| 30 | 🔴 F 🪦 | [mem0ai/mem0-mcp](https://github.com/mem0ai/mem0-mcp) | **39** | 16 | 23 | 660 | 8mo | — | [🔍](reports/mem0ai__mem0-mcp.md) |
+| 5 | 🟢 A | [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | **100** | 50 | 50 | 6,206 | 0mo | — | [🔍](reports/sooperset__mcp-atlassian.md) |
+| 22 | 🟩 B | [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) | **84** | 42 | 42 | 4,748 | 0mo | ▲3 | [🔍](reports/makenotion__notion-mcp-server.md) |
+| 30 | 🔴 F 🪦 | [mem0ai/mem0-mcp](https://github.com/mem0ai/mem0-mcp) | **39** | 16 | 23 | 662 | 8mo | — | [🔍](reports/mem0ai__mem0-mcp.md) |
 
 ### Web, search & browsing
 
 | # | Grade | Server | Trust | Sec | Live | ⭐ | Last push | Δ | Report |
 |--:|:-----:|:-------|:-----:|:---:|:----:|--:|:---------:|:--|:------:|
-| 6 | 🟢 A | [upstash/context7](https://github.com/upstash/context7) | **100** | 50 | 50 | 66,041 | 0mo | — | [🔍](reports/upstash__context7.md) |
-| 9 | 🟢 A | [apify/actors-mcp-server](https://github.com/apify/apify-mcp-server) | **92** | 50 | 42 | 19,681 | 0mo | ▲1 | [🔍](reports/apify__actors-mcp-server.md) |
-| 21 | 🟩 B | [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | **84** | 42 | 42 | 5,307 | 0mo | — | [🔍](reports/exa-labs__exa-mcp-server.md) |
-| 22 | 🟩 B | [mendableai/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) | **84** | 42 | 42 | 8,014 | 0mo | ▲1 | [🔍](reports/mendableai__firecrawl-mcp-server.md) |
-| 28 | 🟠 D 🪦 | [browserbase/mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase) | **74** | 42 | 32 | 3,395 | 4mo | — | [🔍](reports/browserbase__mcp-server-browserbase.md) |
+| 6 | 🟢 A | [upstash/context7](https://github.com/upstash/context7) | **100** | 50 | 50 | 66,419 | 0mo | — | [🔍](reports/upstash__context7.md) |
+| 9 | 🟢 A | [apify/actors-mcp-server](https://github.com/apify/apify-mcp-server) | **92** | 50 | 42 | 20,848 | 0mo | — | [🔍](reports/apify__actors-mcp-server.md) |
+| 21 | 🟩 B | [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | **84** | 42 | 42 | 5,332 | 0mo | — | [🔍](reports/exa-labs__exa-mcp-server.md) |
+| 23 | 🟩 B | [mendableai/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) | **84** | 42 | 42 | 8,063 | 0mo | ▼1 | [🔍](reports/mendableai__firecrawl-mcp-server.md) |
+| 27 | 🟠 D 🪦 | [browserbase/mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase) | **74** | 42 | 32 | 3,397 | 4mo | ▲1 | [🔍](reports/browserbase__mcp-server-browserbase.md) |
 
 ### Databases & data
 
 | # | Grade | Server | Trust | Sec | Live | ⭐ | Last push | Δ | Report |
 |--:|:-----:|:-------|:-----:|:---:|:----:|--:|:---------:|:--|:------:|
-| 7 | 🟢 A | [qdrant/mcp-server-qdrant](https://github.com/qdrant/mcp-server-qdrant) | **97** | 50 | 47 | 1,584 | 0mo | — | [🔍](reports/qdrant__mcp-server-qdrant.md) |
-| 13 | 🟢 A | [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) | **92** | 42 | 50 | 1,170 | 0mo | ▲1 | [🔍](reports/mongodb-js__mongodb-mcp-server.md) |
-| 15 | 🟢 A | [elastic/mcp-server-elasticsearch](https://github.com/elastic/mcp-server-elasticsearch) | **90** | 42 | 48 | 742 | 0mo | ▲1 | [🔍](reports/elastic__mcp-server-elasticsearch.md) |
-| 17 | 🟢 A | [redis/mcp-redis](https://github.com/redis/mcp-redis) | **90** | 42 | 48 | 646 | 0mo | — | [🔍](reports/redis__mcp-redis.md) |
-| 20 | 🟢 A | [supabase-community/supabase-mcp](https://github.com/supabase/mcp) | **86** | 44 | 42 | 3,038 | 0mo | — | [🔍](reports/supabase-community__supabase-mcp.md) |
-| 23 | 🟩 B | [neondatabase/mcp-server-neon](https://github.com/neondatabase/mcp-server-neon) | **81** | 36 | 45 | 670 | 0mo | ▲1 | [🔍](reports/neondatabase__mcp-server-neon.md) |
-| 29 | 🟠 D 🪦 | [chroma-core/chroma-mcp](https://github.com/chroma-core/chroma-mcp) | **70** | 50 | 20 | 605 | 14mo | — | [🔍](reports/chroma-core__chroma-mcp.md) |
+| 7 | 🟢 A | [qdrant/mcp-server-qdrant](https://github.com/qdrant/mcp-server-qdrant) | **97** | 50 | 47 | 1,588 | 0mo | — | [🔍](reports/qdrant__mcp-server-qdrant.md) |
+| 13 | 🟢 A | [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) | **92** | 42 | 50 | 1,171 | 0mo | — | [🔍](reports/mongodb-js__mongodb-mcp-server.md) |
+| 15 | 🟢 A | [elastic/mcp-server-elasticsearch](https://github.com/elastic/mcp-server-elasticsearch) | **90** | 42 | 48 | 745 | 0mo | — | [🔍](reports/elastic__mcp-server-elasticsearch.md) |
+| 17 | 🟢 A | [redis/mcp-redis](https://github.com/redis/mcp-redis) | **90** | 42 | 48 | 648 | 0mo | — | [🔍](reports/redis__mcp-redis.md) |
+| 20 | 🟢 A | [supabase-community/supabase-mcp](https://github.com/supabase/mcp) | **86** | 44 | 42 | 3,057 | 0mo | — | [🔍](reports/supabase-community__supabase-mcp.md) |
+| 24 | 🟩 B | [neondatabase/mcp-server-neon](https://github.com/neondatabase/mcp-server-neon) | **81** | 36 | 45 | 672 | 0mo | ▼1 | [🔍](reports/neondatabase__mcp-server-neon.md) |
+| 28 | 🟠 D 🪦 | [chroma-core/chroma-mcp](https://github.com/chroma-core/chroma-mcp) | **70** | 50 | 20 | 605 | 15mo | ▲1 | [🔍](reports/chroma-core__chroma-mcp.md) |
 
 ---
 
@@ -136,4 +137,4 @@ Every point is an evidence-based signal. Nothing is hand-tuned per repo. Read th
 
 ---
 
-<sub>🤖 Auto-generated 2026-12-07 17:57 UTC · 30 servers · methodology v1.0.0. This project is not affiliated with Anthropic or the MCP maintainers. Grades are heuristic and informational.</sub>
+<sub>🤖 Auto-generated 2026-12-14 23:59 UTC · 30 servers · methodology v1.0.0. This project is not affiliated with Anthropic or the MCP maintainers. Grades are heuristic and informational.</sub>

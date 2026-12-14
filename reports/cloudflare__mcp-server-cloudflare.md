@@ -4,7 +4,7 @@
 
 > Product specific Cloudflare MCP servers
 
-[🔗 Repository](https://github.com/cloudflare/mcp-server-cloudflare) · ⭐ 4,521 · TypeScript · last push 46 days ago
+[🔗 Repository](https://github.com/cloudflare/mcp-server-cloudflare) · ⭐ 4,534 · TypeScript · last push 53 days ago
 
 ## Score breakdown
 
@@ -35,7 +35,7 @@
 - ✅ Cuts tagged releases _(+8)_
 - ✅ Issue close rate 73% _(+8)_
 - ✅ Publishes an installable package _(+6)_
-- ✅ 4,521 stars _(+6)_
+- ✅ 4,534 stars _(+6)_
 
 **Missing:**
 - _Nothing missing._
@@ -46,4 +46,4 @@
 
 This is an **automated heuristic over public GitHub signals**, not a security audit. A missing signal is **not** a vulnerability — it may just mean the project doesn't advertise it. If you maintain this repo and want to improve or dispute the grade, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
-<sub>Generated 2026-12-07 17:57 UTC · methodology v1.0.0 · [← back to the index](../README.md)</sub>
+<sub>Generated 2026-12-14 23:59 UTC · methodology v1.0.0 · [← back to the index](../README.md)</sub>
